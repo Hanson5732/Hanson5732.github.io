@@ -63,6 +63,47 @@
       </p>
     </div>
 
+    <!-- 科研成果 0: Qodex 技术报告 -->
+    <div class="publication-card">
+      <div class="pub-header">
+        <h2 class="pub-title">Qodex: An Autonomous Agent for Exam Question Generation, Quality Assurance, and Constraint-Aware Assembly</h2>
+        <span class="pub-badge">技术报告 · 2026</span>
+      </div>
+      <p class="pub-authors">
+        <span class="pub-author-me">黄瀚祺 (Hanqi Huang)</span>
+      </p>
+      <p class="pub-venue">
+        技术报告与开源系统, 2026.
+      </p>
+
+      <div class="pub-abstract">
+        <strong>摘要：</strong> Qodex 是面向计算机考研 408 的自主 AI 试题工作流，基于 Pi Agent 运行时、Next.js 教师工作台、3 个 FastAPI 微服务与 PostgreSQL 17 构建自主命题、AI 审校、版本化题库与二分图约束组卷闭环。本人主导可复用 6-Gate 学科知识库流水线（基于 MinerU、<code>jieba</code> 与 SQLite FTS5 BM25，入库 5 本 408 教材共 2,556 片段 / 索引 2,403 条，通过 160 项测试与 15/15 故障注入检查）、<code>search_kb</code> 带章节页码锚点的审校证据接入、Next.js 工作台知识库界面开发，以及检索与消融评测（97 条查询 Recall@2 达 81.82%，单源知识库将事实审校召回率从 37.5% 提升至 47.5% 且保持 0/60 误报）。
+      </div>
+
+      <div class="pub-actions">
+        <a href="../assets/docs/Qodex_Technical_Report.pdf" target="_blank" class="btn btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+          下载技术报告 (PDF)
+        </a>
+        <a href="https://github.com/Hanson5732/Qodex" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          GitHub 仓库
+        </a>
+      </div>
+
+      <!-- BibTeX Box -->
+      <div style="margin-top: 1rem;">
+        <span style="font-size:0.82rem; font-weight:600; color:var(--text-light); text-transform:uppercase;">BibTeX 引用格式:</span>
+        <div class="bibtex-box" id="bib-qodex">
+          <button class="copy-btn" onclick="copyBibtex('bib-qodex')">复制 BibTeX</button>
+@techreport{huang2026qodex,
+  author = {Huang, Hanqi},
+  title  = {Qodex: An Autonomous Agent for Exam Question Generation, Quality Assurance, and Constraint-Aware Assembly},
+  year   = {2026},
+  url    = {https://github.com/Hanson5732/Qodex}
+}</div>
+      </div>
+    </div>
+
     <!-- 论文卡片 1 -->
     <div class="publication-card">
       <div class="pub-header">

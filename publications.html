@@ -61,6 +61,47 @@
       </p>
     </div>
 
+    <!-- Publication Card 0: Qodex Technical Report -->
+    <div class="publication-card">
+      <div class="pub-header">
+        <h2 class="pub-title">Qodex: An Autonomous Agent for Exam Question Generation, Quality Assurance, and Constraint-Aware Assembly</h2>
+        <span class="pub-badge">Technical Report · 2026</span>
+      </div>
+      <p class="pub-authors">
+        <span class="pub-author-me">Hanqi Huang</span>
+      </p>
+      <p class="pub-venue">
+        Technical Report &amp; Open-Source System, 2026.
+      </p>
+
+      <div class="pub-abstract">
+        <strong>Abstract:</strong> Qodex is an autonomous agent workflow for China's Computer Science 408 postgraduate entrance exam built on the Pi coding-agent runtime, Next.js workbench, three FastAPI microservices, and PostgreSQL 17. My contributions focus on the repeatable six-phase subject knowledge base (2,556 stored / 2,403 indexed chunks across 5 textbooks using MinerU, <code>jieba</code>, and SQLite FTS5 BM25, validated by 6 quality gates, 160 tests, and 15/15 caught mutation checks), <code>search_kb</code> integration with section/page provenance into the factual exam checker, Next.js workbench KB management UI, and retrieval/ablation evaluations (81.82% Recall@2 on 97 queries; single-source retrieval lifted factual-review recall from 37.5% to 47.5% with 0/60 clean false positives).
+      </div>
+
+      <div class="pub-actions">
+        <a href="assets/docs/Qodex_Technical_Report.pdf" target="_blank" class="btn btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+          Download Report (PDF)
+        </a>
+        <a href="https://github.com/Hanson5732/Qodex" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          GitHub Repository
+        </a>
+      </div>
+
+      <!-- BibTeX Box -->
+      <div style="margin-top: 1rem;">
+        <span style="font-size:0.82rem; font-weight:600; color:var(--text-light); text-transform:uppercase;">BibTeX Citation:</span>
+        <div class="bibtex-box" id="bib-qodex">
+          <button class="copy-btn" onclick="copyBibtex('bib-qodex')">Copy BibTeX</button>
+@techreport{huang2026qodex,
+  author = {Huang, Hanqi},
+  title  = {Qodex: An Autonomous Agent for Exam Question Generation, Quality Assurance, and Constraint-Aware Assembly},
+  year   = {2026},
+  url    = {https://github.com/Hanson5732/Qodex}
+}</div>
+      </div>
+    </div>
+
     <!-- Publication Card 1 -->
     <div class="publication-card">
       <div class="pub-header">
