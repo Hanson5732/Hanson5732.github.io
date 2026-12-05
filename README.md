@@ -17,7 +17,7 @@ Built with modern semantic **HTML5, CSS3, and vanilla JavaScript**, requiring **
   - **KaTeX** integration for LaTeX equations (e.g., $R^2$, MAE, RMSE).
   - Academic publication cards with DOI links, PDF full text access, and a **One-Click BibTeX Copy** button.
 - **Portfolio & Project Showcase**:
-  - Interactive project filtering by category (*All*, *AI & LLMs*, *Materials Informatics & HPC*, *Full-Stack & Systems*).
+  - Interactive project filtering by category (*All*, *AI & LLMs*, *Machine Learning & HPC*, *Full-Stack & Systems*).
 - **Responsive & Mobile Friendly**:
   - Collapsible navigation bar for smartphones and tablets.
 - **Ready for GitHub Pages**:
